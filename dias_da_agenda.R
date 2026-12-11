@@ -90,7 +90,7 @@ if (all(is.na(special[diasAno$dia[diasAno$mes == mesFoco & diasAno$atvdds == "Fe
     cr.special <- c("#b0e9fc","#b0e9fc")
 }
 
-png(filename= paste0("C:/Users/PC-BNR/Pictures/calendario/mes_",
+png(filename= paste0("C:/Users/calendario/mes_",
                      unique(diasAno$nMes[diasAno$mes == mesFoco]),".png"),
     bg = "transparent",
     width = 21, height = 15, units = "cm", res = 300)
