@@ -32,7 +32,7 @@ library(png)
 ################################################################################
 # 
 
-setwd("G:/coisasPessoais/desenhos/calendario/agenda")
+# setwd("G:/calendario/agenda")
 
 # nomes dos dias da semana (e abreviações)
 diasSemana <- data.frame(fullname = c("Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"),
